@@ -54,7 +54,7 @@
     "LICENSE"
   ],
   "devDependencies": {
-    "eslint": "^8.50.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.0.0"
   },
   "dependencies": {},
